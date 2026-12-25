@@ -1,0 +1,20 @@
+{
+  "spider": "./jar/spider.jar;md5;0bee965f16e9128829fab50d6fa1d873",
+  "sites": [
+    {
+      "key": "live36",
+      "name": "36直播",
+      "type": 3,
+      "api": "./py/36直播.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "ads": []
+}
